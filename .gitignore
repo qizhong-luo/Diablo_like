@@ -74,3 +74,20 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal project directories below the repository root
+**/Binaries/
+**/Intermediate/
+**/DerivedDataCache/
+**/Saved/
+**/.idea/
+**/.vs/
+**/.vscode/
+**/Config/DefaultEditorPerProjectUserSettings.ini
+**/Config/DefaultCrypto.ini
+**/Config/User*.ini
+.env
+.env.*
+*.pfx
+*.key
+*.keystore
