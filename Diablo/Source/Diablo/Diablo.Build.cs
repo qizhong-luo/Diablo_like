@@ -20,6 +20,8 @@ public class Diablo : ModuleRules
 			"StateTreeModule",
 			"GameplayStateTreeModule",
 			"Niagara",
+			"AudioMixer",
+            "ProceduralMeshComponent",
 			"UMG",
 			"Slate"
 		});

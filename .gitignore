@@ -91,3 +91,5 @@ DerivedDataCache/*
 *.pfx
 *.key
 *.keystore
+
+Diablo/Build/Windows/FileOpenOrder/*.log
